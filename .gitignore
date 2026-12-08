@@ -1,0 +1,10 @@
+backend/.venv/
+backend/fractionpulse.db
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+
+# Local secrets (e.g. VITE_API_BASE, SMTP settings)
+.env
+.env.*
